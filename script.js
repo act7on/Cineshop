@@ -1,10 +1,4 @@
-// ============================================
-// CineShop - Movie Purchasing Site
-// Simulated React + Django + MySQL Architecture
-// Built by a Rookie Student with ❤️
-// ============================================
 
-// --- DATABASE SIMULATION (MySQL equivalent) ---
 const DB = {
   movies: [
     {
